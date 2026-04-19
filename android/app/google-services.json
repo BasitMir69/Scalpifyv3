@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "94764814796",
+    "project_id": "scalpifyv2",
+    "storage_bucket": "scalpifyv2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94764814796:android:be772ed925b08320bc0d69",
+        "android_client_info": {
+          "package_name": "com.example.scalpify"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "94764814796-4nvppaiih1g2h5f3nussoctnl2kqai8n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6G3o5lkigacv9NT0R19q1OoqOlGxs5FU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "94764814796-4nvppaiih1g2h5f3nussoctnl2kqai8n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "94764814796-0fvr3j441bo493o03d63j35qhn26f49i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.scalpify"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94764814796:android:7cb73c291a468610bc0d69",
+        "android_client_info": {
+          "package_name": "com.scalpify.scalpify_v3"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "94764814796-4nvppaiih1g2h5f3nussoctnl2kqai8n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6G3o5lkigacv9NT0R19q1OoqOlGxs5FU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "94764814796-4nvppaiih1g2h5f3nussoctnl2kqai8n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "94764814796-0fvr3j441bo493o03d63j35qhn26f49i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.scalpify"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
