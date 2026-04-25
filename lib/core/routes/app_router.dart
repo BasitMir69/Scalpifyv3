@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import '../../features/auth/screens/landing_screen.dart';
 import '../../features/onboarding/screens/onboarding_screen.dart';
@@ -12,8 +13,10 @@ import '../../features/home/screens/change_password_screen.dart';
 import '../../features/home/screens/help_support_screen.dart';
 import '../../features/home/screens/theme_settings_screen.dart';
 import '../../features/scan/screens/scan_screen.dart';
+import '../../features/scan/screens/result/hair_journey_result_screen.dart';
 import '../../features/treatment/screens/treatment_screen.dart';
 import '../../features/ask_ai/screens/ask_ai_screen.dart';
+import '../../features/scan/models/hair_journey_result.dart';
 
 class AppRoutes {
   static const String splash = '/';
@@ -33,6 +36,7 @@ class AppRoutes {
   static const String privacy = '/profile/privacy';
   static const String appearance = '/profile/appearance';
   static const String scan = '/scan';
+  static const String hairJourneyResult = '/scan/result';
   static const String treatment = '/treatment';
   static const String askAi = '/ask-ai';
 }
@@ -105,6 +109,27 @@ class AppRouter {
       GoRoute(
         path: AppRoutes.scan,
         builder: (context, state) => const ScanScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.hairJourneyResult,
+        builder: (context, state) {
+          final extra = state.extra;
+          if (extra is HairJourneyResult) {
+            return HairJourneyResultScreen(result: extra);
+          }
+
+          return Scaffold(
+            appBar: AppBar(title: const Text('Your Hair Journey')),
+            body: Center(
+              child: Text(
+                extra == null
+                    ? 'No hair journey result was provided.'
+                    : 'Unexpected hair journey data was provided.',
+                textAlign: TextAlign.center,
+              ),
+            ),
+          );
+        },
       ),
       GoRoute(
         path: AppRoutes.treatment,
